@@ -703,14 +703,6 @@
   "usadas": 63
  },
  "vuelos": {
-  "ACE|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 446.0
-  },
-  "ACE|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 514.0
-  },
   "ACE|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 307.0
@@ -2139,14 +2131,6 @@
    "bajo_umbral": false,
    "precio": 153.0
   },
-  "ALC|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 154.0
-  },
-  "ALC|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 89.0
-  },
   "ALC|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 154.0
@@ -3562,14 +3546,6 @@
   "ALC|2027-06-24|2027-07-01": {
    "bajo_umbral": false,
    "precio": 74.0
-  },
-  "AMS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 306.0
-  },
-  "AMS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 244.0
   },
   "AMS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -4991,14 +4967,6 @@
    "bajo_umbral": false,
    "precio": 277.0
   },
-  "BCN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 167.0
-  },
-  "BCN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 133.0
-  },
   "BCN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 160.0
@@ -6406,14 +6374,6 @@
   "BCN|2027-06-22|2027-06-29": {
    "bajo_umbral": false,
    "precio": 87.0
-  },
-  "BEG|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 478.0
-  },
-  "BEG|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 580.0
   },
   "BEG|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -7838,14 +7798,6 @@
   "BEG|2027-06-23|2027-06-30": {
    "bajo_umbral": false,
    "precio": 230.0
-  },
-  "BER|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 500.0
-  },
-  "BER|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 311.0
   },
   "BER|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -9287,14 +9239,6 @@
    "bajo_umbral": false,
    "precio": 325.0
   },
-  "BES|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 424.0
-  },
-  "BES|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 144.0
-  },
   "BES|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 375.0
@@ -10623,14 +10567,6 @@
    "bajo_umbral": false,
    "precio": 307.0
   },
-  "BGY|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 289.0
-  },
-  "BGY|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 142.0
-  },
   "BGY|2026-12-28|2027-01-04": {
    "bajo_umbral": false,
    "precio": 123.0
@@ -11538,14 +11474,6 @@
   "BGY|2027-06-22|2027-06-29": {
    "bajo_umbral": false,
    "precio": 149.0
-  },
-  "BHX|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 610.0
-  },
-  "BHX|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 89.0
   },
   "BHX|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -12987,14 +12915,6 @@
    "bajo_umbral": false,
    "precio": 202.0
   },
-  "BIO|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 238.0
-  },
-  "BIO|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 146.0
-  },
   "BIO|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 172.0
@@ -14426,14 +14346,6 @@
   "BIO|2027-06-24|2027-07-01": {
    "bajo_umbral": false,
    "precio": 81.0
-  },
-  "BLQ|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 414.0
-  },
-  "BLQ|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 195.0
   },
   "BLQ|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -15871,14 +15783,6 @@
    "bajo_umbral": false,
    "precio": 135.0
   },
-  "BOD|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 365.0
-  },
-  "BOD|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 145.0
-  },
   "BOD|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 283.0
@@ -17310,14 +17214,6 @@
   "BOD|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 244.0
-  },
-  "BRI|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 374.0
-  },
-  "BRI|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 290.0
   },
   "BRI|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -18759,14 +18655,6 @@
    "bajo_umbral": false,
    "precio": 302.0
   },
-  "BRS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 2508.0
-  },
-  "BRS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 2363.0
-  },
   "BRS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 717.0
@@ -20182,14 +20070,6 @@
   "BRS|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 526.0
-  },
-  "BRU|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 309.0
-  },
-  "BRU|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 210.0
   },
   "BRU|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -21631,14 +21511,6 @@
    "bajo_umbral": false,
    "precio": 271.0
   },
-  "BSL|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 275.0
-  },
-  "BSL|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 257.0
-  },
   "BSL|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 402.0
@@ -23054,14 +22926,6 @@
   "BSL|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 283.0
-  },
-  "BUD|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 407.0
-  },
-  "BUD|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 536.0
   },
   "BUD|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -25051,14 +24915,6 @@
    "bajo_umbral": false,
    "precio": 174.0
   },
-  "CAG|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 584.0
-  },
-  "CAG|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 123.0
-  },
   "CAG|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 494.0
@@ -26234,14 +26090,6 @@
   "CAG|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 205.0
-  },
-  "CDG|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 222.0
-  },
-  "CDG|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 241.0
   },
   "CDG|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -27675,14 +27523,6 @@
    "bajo_umbral": false,
    "precio": 236.0
   },
-  "CGN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 420.0
-  },
-  "CGN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 116.0
-  },
   "CGN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 301.0
@@ -29115,14 +28955,6 @@
    "bajo_umbral": false,
    "precio": 142.0
   },
-  "CMN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 357.0
-  },
-  "CMN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 585.0
-  },
   "CMN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 530.0
@@ -30554,14 +30386,6 @@
   "CMN|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 259.0
-  },
-  "CPH|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 336.0
-  },
-  "CPH|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 296.0
   },
   "CPH|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -32003,14 +31827,6 @@
    "bajo_umbral": false,
    "precio": 331.0
   },
-  "CRL|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 422.0
-  },
-  "CRL|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 307.0
-  },
   "CRL|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 578.0
@@ -32742,14 +32558,6 @@
   "CRL|2027-06-22|2027-06-29": {
    "bajo_umbral": false,
    "precio": 175.0
-  },
-  "CTA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 443.0
-  },
-  "CTA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 254.0
   },
   "CTA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -34166,14 +33974,6 @@
   "CTA|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 188.0
-  },
-  "DUB|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 214.0
-  },
-  "DUB|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 142.0
   },
   "DUB|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -35594,14 +35394,6 @@
   "DUB|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 245.0
-  },
-  "DUS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 293.0
-  },
-  "DUS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 171.0
   },
   "DUS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -37043,14 +36835,6 @@
    "bajo_umbral": false,
    "precio": 257.0
   },
-  "EAS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 558.0
-  },
-  "EAS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 226.0
-  },
   "EAS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 434.0
@@ -38479,14 +38263,6 @@
    "bajo_umbral": false,
    "precio": 255.0
   },
-  "EDI|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 427.0
-  },
-  "EDI|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 427.0
-  },
   "EDI|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 382.0
@@ -39910,14 +39686,6 @@
   "EDI|2027-06-24|2027-06-27": {
    "bajo_umbral": false,
    "precio": 354.0
-  },
-  "EIN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 1837.0
-  },
-  "EIN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 208.0
   },
   "EIN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -41487,14 +41255,6 @@
    "bajo_umbral": false,
    "precio": 312.0
   },
-  "FCO|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 230.0
-  },
-  "FCO|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 130.0
-  },
   "FCO|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 200.0
@@ -42935,14 +42695,6 @@
    "bajo_umbral": false,
    "precio": 100.0
   },
-  "FKB|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 291.0
-  },
-  "FKB|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 124.0
-  },
   "FKB|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 155.0
@@ -43354,14 +43106,6 @@
   "FKB|2027-06-23|2027-06-30": {
    "bajo_umbral": false,
    "precio": 219.0
-  },
-  "FRA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 402.0
-  },
-  "FRA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 195.0
   },
   "FRA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -44803,14 +44547,6 @@
    "bajo_umbral": false,
    "precio": 240.0
   },
-  "FUE|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 564.0
-  },
-  "FUE|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 469.0
-  },
   "FUE|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 558.0
@@ -46251,14 +45987,6 @@
    "bajo_umbral": false,
    "precio": 108.0
   },
-  "GVA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 257.0
-  },
-  "GVA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 317.0
-  },
   "GVA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 219.0
@@ -47687,14 +47415,6 @@
    "bajo_umbral": false,
    "precio": 268.0
   },
-  "HAM|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 352.0
-  },
-  "HAM|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 333.0
-  },
   "HAM|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 337.0
@@ -49115,14 +48835,6 @@
    "bajo_umbral": false,
    "precio": 280.0
   },
-  "IBZ|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 238.0
-  },
-  "IBZ|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 80.0
-  },
   "IBZ|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 129.0
@@ -50523,14 +50235,6 @@
    "bajo_umbral": false,
    "precio": 153.0
   },
-  "IST|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 443.0
-  },
-  "IST|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 644.0
-  },
   "IST|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 534.0
@@ -51930,14 +51634,6 @@
   "IST|2027-06-23|2027-06-26": {
    "bajo_umbral": false,
    "precio": 375.0
-  },
-  "KRK|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 426.0
-  },
-  "KRK|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 665.0
   },
   "KRK|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -53375,14 +53071,6 @@
    "bajo_umbral": false,
    "precio": 218.0
   },
-  "LCG|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 135.0
-  },
-  "LCG|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 150.0
-  },
   "LCG|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 150.0
@@ -53429,7 +53117,7 @@
   },
   "LCG|2027-01-02|2027-01-09": {
    "bajo_umbral": false,
-   "precio": 103.0
+   "precio": 93.0
   },
   "LCG|2027-01-03|2027-01-06": {
    "bajo_umbral": false,
@@ -53437,7 +53125,7 @@
   },
   "LCG|2027-01-03|2027-01-10": {
    "bajo_umbral": false,
-   "precio": 163.0
+   "precio": 178.0
   },
   "LCG|2027-01-04|2027-01-07": {
    "bajo_umbral": false,
@@ -53453,7 +53141,7 @@
   },
   "LCG|2027-01-05|2027-01-12": {
    "bajo_umbral": false,
-   "precio": 83.0
+   "precio": 93.0
   },
   "LCG|2027-01-06|2027-01-09": {
    "bajo_umbral": false,
@@ -53485,7 +53173,7 @@
   },
   "LCG|2027-01-09|2027-01-16": {
    "bajo_umbral": false,
-   "precio": 114.0
+   "precio": 98.0
   },
   "LCG|2027-01-10|2027-01-13": {
    "bajo_umbral": false,
@@ -53509,7 +53197,7 @@
   },
   "LCG|2027-01-12|2027-01-19": {
    "bajo_umbral": false,
-   "precio": 52.0
+   "precio": 55.0
   },
   "LCG|2027-01-13|2027-01-16": {
    "bajo_umbral": false,
@@ -53565,7 +53253,7 @@
   },
   "LCG|2027-01-19|2027-01-26": {
    "bajo_umbral": false,
-   "precio": 56.0
+   "precio": 52.0
   },
   "LCG|2027-01-20|2027-01-23": {
    "bajo_umbral": false,
@@ -53573,7 +53261,7 @@
   },
   "LCG|2027-01-20|2027-01-27": {
    "bajo_umbral": false,
-   "precio": 150.0
+   "precio": 146.0
   },
   "LCG|2027-01-21|2027-01-24": {
    "bajo_umbral": false,
@@ -53621,7 +53309,7 @@
   },
   "LCG|2027-01-26|2027-02-02": {
    "bajo_umbral": false,
-   "precio": 48.0
+   "precio": 52.0
   },
   "LCG|2027-01-27|2027-01-30": {
    "bajo_umbral": false,
@@ -53685,7 +53373,7 @@
   },
   "LCG|2027-02-03|2027-02-10": {
    "bajo_umbral": false,
-   "precio": 146.0
+   "precio": 129.0
   },
   "LCG|2027-02-04|2027-02-07": {
    "bajo_umbral": false,
@@ -53701,7 +53389,7 @@
   },
   "LCG|2027-02-05|2027-02-12": {
    "bajo_umbral": false,
-   "precio": 150.0
+   "precio": 135.0
   },
   "LCG|2027-02-06|2027-02-09": {
    "bajo_umbral": false,
@@ -53709,7 +53397,7 @@
   },
   "LCG|2027-02-06|2027-02-13": {
    "bajo_umbral": false,
-   "precio": 48.0
+   "precio": 52.0
   },
   "LCG|2027-02-07|2027-02-10": {
    "bajo_umbral": false,
@@ -53733,7 +53421,7 @@
   },
   "LCG|2027-02-09|2027-02-16": {
    "bajo_umbral": false,
-   "precio": 107.0
+   "precio": 117.0
   },
   "LCG|2027-02-10|2027-02-13": {
    "bajo_umbral": false,
@@ -53749,7 +53437,7 @@
   },
   "LCG|2027-02-11|2027-02-18": {
    "bajo_umbral": false,
-   "precio": 160.0
+   "precio": 164.0
   },
   "LCG|2027-02-12|2027-02-15": {
    "bajo_umbral": false,
@@ -53757,7 +53445,7 @@
   },
   "LCG|2027-02-12|2027-02-19": {
    "bajo_umbral": false,
-   "precio": 150.0
+   "precio": 135.0
   },
   "LCG|2027-02-13|2027-02-16": {
    "bajo_umbral": false,
@@ -53813,7 +53501,7 @@
   },
   "LCG|2027-02-19|2027-02-26": {
    "bajo_umbral": false,
-   "precio": 150.0
+   "precio": 135.0
   },
   "LCG|2027-02-20|2027-02-23": {
    "bajo_umbral": false,
@@ -54814,14 +54502,6 @@
   "LCG|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 56.0
-  },
-  "LEI|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 222.0
-  },
-  "LEI|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 202.0
   },
   "LEI|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -56258,14 +55938,6 @@
   "LEI|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 122.0
-  },
-  "LGW|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 216.0
-  },
-  "LGW|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 150.0
   },
   "LGW|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -57707,14 +57379,6 @@
    "bajo_umbral": false,
    "precio": 138.0
   },
-  "LHR|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 297.0
-  },
-  "LHR|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 192.0
-  },
   "LHR|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 216.0
@@ -59154,14 +58818,6 @@
   "LHR|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 250.0
-  },
-  "LIS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 418.0
-  },
-  "LIS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 357.0
   },
   "LIS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -60603,14 +60259,6 @@
    "bajo_umbral": false,
    "precio": 125.0
   },
-  "LPA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 341.0
-  },
-  "LPA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 212.0
-  },
   "LPA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 208.0
@@ -62051,14 +61699,6 @@
    "bajo_umbral": false,
    "precio": 85.0
   },
-  "LPL|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 1480.0
-  },
-  "LPL|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 859.0
-  },
   "LPL|2026-12-28|2027-01-04": {
    "bajo_umbral": false,
    "precio": 141.0
@@ -63267,10 +62907,6 @@
    "bajo_umbral": false,
    "precio": 1430.0
   },
-  "LTN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 80.0
-  },
   "LTN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 210.0
@@ -64158,14 +63794,6 @@
   "LTN|2027-06-24|2027-07-01": {
    "bajo_umbral": false,
    "precio": 89.0
-  },
-  "LYS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 307.0
-  },
-  "LYS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 159.0
   },
   "LYS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -65562,14 +65190,6 @@
   "LYS|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 108.0
-  },
-  "MAD|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 103.0
-  },
-  "MAD|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 103.0
   },
   "MAD|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -67003,14 +66623,6 @@
    "bajo_umbral": false,
    "precio": 115.0
   },
-  "MAN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 292.0
-  },
-  "MAN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 184.0
-  },
   "MAN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 244.0
@@ -68422,14 +68034,6 @@
   "MAN|2027-06-24|2027-06-27": {
    "bajo_umbral": false,
    "precio": 213.0
-  },
-  "MLN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 276.0
-  },
-  "MLN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 277.0
   },
   "MLN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -69871,14 +69475,6 @@
    "bajo_umbral": false,
    "precio": 199.0
   },
-  "MPL|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 520.0
-  },
-  "MPL|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 123.0
-  },
   "MPL|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 493.0
@@ -71142,14 +70738,6 @@
   "MPL|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 354.0
-  },
-  "MRS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 287.0
-  },
-  "MRS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 265.0
   },
   "MRS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -72566,14 +72154,6 @@
   "MRS|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 114.0
-  },
-  "MUC|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 410.0
-  },
-  "MUC|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 332.0
   },
   "MUC|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -74014,14 +73594,6 @@
   "MUC|2027-06-25|2027-07-02": {
    "bajo_umbral": false,
    "precio": 318.0
-  },
-  "MXP|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 325.0
-  },
-  "MXP|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 96.0
   },
   "MXP|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -76119,14 +75691,6 @@
    "bajo_umbral": false,
    "precio": 185.0
   },
-  "NTE|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 438.0
-  },
-  "NTE|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 133.0
-  },
   "NTE|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 252.0
@@ -77554,14 +77118,6 @@
   "NTE|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 182.0
-  },
-  "NUE|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 228.0
-  },
-  "NUE|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 89.0
   },
   "NUE|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -79003,14 +78559,6 @@
    "bajo_umbral": false,
    "precio": 310.0
   },
-  "OPO|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 179.0
-  },
-  "OPO|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 65.0
-  },
   "OPO|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 134.0
@@ -80443,14 +79991,6 @@
    "bajo_umbral": false,
    "precio": 107.0
   },
-  "ORK|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 591.0
-  },
-  "ORK|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 605.0
-  },
   "ORK|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 422.0
@@ -81850,14 +81390,6 @@
   "ORK|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 609.0
-  },
-  "ORY|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 198.0
-  },
-  "ORY|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 162.0
   },
   "ORY|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -83299,14 +82831,6 @@
    "bajo_umbral": false,
    "precio": 188.0
   },
-  "OTP|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 684.0
-  },
-  "OTP|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 679.0
-  },
   "OTP|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 424.0
@@ -84738,14 +84262,6 @@
   "OTP|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 365.0
-  },
-  "OVD|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 152.0
-  },
-  "OVD|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 152.0
   },
   "OVD|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -86179,14 +85695,6 @@
    "bajo_umbral": false,
    "precio": 59.0
   },
-  "PMI|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 119.0
-  },
-  "PMI|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 124.0
-  },
   "PMI|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 106.0
@@ -87563,14 +87071,6 @@
    "bajo_umbral": false,
    "precio": 60.0
   },
-  "PNA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 488.0
-  },
-  "PNA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 524.0
-  },
   "PNA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 489.0
@@ -88085,7 +87585,7 @@
   },
   "PNA|2027-03-02|2027-03-05": {
    "bajo_umbral": false,
-   "precio": 287.0
+   "precio": 294.0
   },
   "PNA|2027-03-02|2027-03-09": {
    "bajo_umbral": false,
@@ -88181,7 +87681,7 @@
   },
   "PNA|2027-03-14|2027-03-17": {
    "bajo_umbral": false,
-   "precio": 261.0
+   "precio": 253.0
   },
   "PNA|2027-03-14|2027-03-21": {
    "bajo_umbral": false,
@@ -88293,7 +87793,7 @@
   },
   "PNA|2027-03-28|2027-03-31": {
    "bajo_umbral": false,
-   "precio": 291.0
+   "precio": 283.0
   },
   "PNA|2027-03-28|2027-04-04": {
    "bajo_umbral": false,
@@ -88381,7 +87881,7 @@
   },
   "PNA|2027-04-08|2027-04-11": {
    "bajo_umbral": false,
-   "precio": 353.0
+   "precio": 358.0
   },
   "PNA|2027-04-08|2027-04-15": {
    "bajo_umbral": false,
@@ -88493,7 +87993,7 @@
   },
   "PNA|2027-04-22|2027-04-25": {
    "bajo_umbral": false,
-   "precio": 155.0
+   "precio": 160.0
   },
   "PNA|2027-04-22|2027-04-29": {
    "bajo_umbral": false,
@@ -88517,7 +88017,7 @@
   },
   "PNA|2027-04-25|2027-04-28": {
    "bajo_umbral": false,
-   "precio": 430.0
+   "precio": 422.0
   },
   "PNA|2027-04-25|2027-05-02": {
    "bajo_umbral": false,
@@ -88998,14 +88498,6 @@
   "PNA|2027-06-24|2027-06-27": {
    "bajo_umbral": false,
    "precio": 180.0
-  },
-  "PRG|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 341.0
-  },
-  "PRG|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 374.0
   },
   "PRG|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -91367,14 +90859,6 @@
    "bajo_umbral": false,
    "precio": 137.0
   },
-  "RAK|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 423.0
-  },
-  "RAK|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 198.0
-  },
   "RAK|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 156.0
@@ -92795,14 +92279,6 @@
    "bajo_umbral": false,
    "precio": 175.0
   },
-  "RBA|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 580.0
-  },
-  "RBA|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 108.0
-  },
   "RBA|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 614.0
@@ -94051,14 +93527,6 @@
    "bajo_umbral": false,
    "precio": 478.0
   },
-  "RNS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 460.0
-  },
-  "RNS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 662.0
-  },
   "RNS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 350.0
@@ -95142,14 +94610,6 @@
   "RNS|2027-06-24|2027-06-27": {
    "bajo_umbral": false,
    "precio": 255.0
-  },
-  "RTM|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 511.0
-  },
-  "RTM|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 219.0
   },
   "RTM|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -96318,14 +95778,6 @@
   "RTM|2027-06-18|2027-06-25": {
    "bajo_umbral": false,
    "precio": 146.0
-  },
-  "SAW|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 351.0
-  },
-  "SAW|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 344.0
   },
   "SAW|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -97759,14 +97211,6 @@
    "bajo_umbral": false,
    "precio": 319.0
   },
-  "SCQ|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 242.0
-  },
-  "SCQ|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 190.0
-  },
   "SCQ|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 148.0
@@ -99199,14 +98643,6 @@
    "bajo_umbral": false,
    "precio": 56.0
   },
-  "SDR|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 439.0
-  },
-  "SDR|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 484.0
-  },
   "SDR|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 414.0
@@ -100618,14 +100054,6 @@
   "SDR|2027-06-22|2027-06-25": {
    "bajo_umbral": false,
    "precio": 231.0
-  },
-  "STN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 178.0
-  },
-  "STN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 61.0
   },
   "STN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -102067,14 +101495,6 @@
    "bajo_umbral": false,
    "precio": 160.0
   },
-  "TFN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 452.0
-  },
-  "TFN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 253.0
-  },
   "TFN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 255.0
@@ -103482,14 +102902,6 @@
   "TFN|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 158.0
-  },
-  "TLS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 386.0
-  },
-  "TLS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 140.0
   },
   "TLS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -104919,14 +104331,6 @@
    "bajo_umbral": false,
    "precio": 253.0
   },
-  "TRN|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 368.0
-  },
-  "TRN|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 314.0
-  },
   "TRN|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 300.0
@@ -106334,14 +105738,6 @@
   "TRN|2027-06-23|2027-06-26": {
    "bajo_umbral": false,
    "precio": 225.0
-  },
-  "TRS|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 987.0
-  },
-  "TRS|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 215.0
   },
   "TRS|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -108611,14 +108007,6 @@
    "bajo_umbral": false,
    "precio": 254.0
   },
-  "VCE|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 422.0
-  },
-  "VCE|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 331.0
-  },
   "VCE|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 223.0
@@ -110635,14 +110023,6 @@
    "bajo_umbral": false,
    "precio": 128.0
   },
-  "VLC|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 149.0
-  },
-  "VLC|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 108.0
-  },
   "VLC|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 149.0
@@ -112071,14 +111451,6 @@
    "bajo_umbral": false,
    "precio": 79.0
   },
-  "WAW|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 192.0
-  },
-  "WAW|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 112.0
-  },
   "WAW|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
    "precio": 361.0
@@ -113502,14 +112874,6 @@
   "WAW|2027-06-23|2027-06-30": {
    "bajo_umbral": false,
    "precio": 120.0
-  },
-  "WRO|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 485.0
-  },
-  "WRO|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 116.0
   },
   "WRO|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
@@ -114946,14 +114310,6 @@
   "WRO|2027-06-25|2027-06-28": {
    "bajo_umbral": false,
    "precio": 320.0
-  },
-  "ZRH|2026-12-27|2026-12-30": {
-   "bajo_umbral": false,
-   "precio": 356.0
-  },
-  "ZRH|2026-12-27|2027-01-03": {
-   "bajo_umbral": false,
-   "precio": 245.0
   },
   "ZRH|2026-12-28|2026-12-31": {
    "bajo_umbral": false,
